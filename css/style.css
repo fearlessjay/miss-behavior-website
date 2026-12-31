@@ -421,7 +421,7 @@ body::after {
   display: grid; grid-template-columns: 1.1fr 1fr; gap: 0;
   overflow: hidden;
 }
-.featured-art { position: relative; min-height: 340px; background: #000 url('../assets/logo-pattern.jpg') center/cover; }
+.featured-art { position: relative; min-height: 340px; background: #000 url('../assets/logo-pattern.webp') center/cover; }
 .featured-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 60%, rgba(5, 5, 7, 0.9)); }
 .featured-body { padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; justify-content: center; gap: 14px; }
 .featured-body h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1; }

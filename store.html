@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Store — Miss Behavior</title>
   <meta name="description" content="Official Miss Behavior merch — tees, hoodies, hats, stickers and posters.">
-  <link rel="icon" href="assets/logo.png">
+  <link rel="icon" href="assets/logo-sm.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +18,7 @@
   <canvas class="decor-bg" aria-hidden="true"></canvas>
 
   <header class="site-nav">
-    <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
+    <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo-sm.webp" alt="Miss Behavior" width="220" height="220" fetchpriority="high" decoding="async"></a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
     <nav aria-label="Primary">
       <ul class="nav-links">
@@ -35,7 +37,7 @@
         <stop offset="1" stop-color="#08080b" />
       </linearGradient>
       <pattern id="pat" patternUnits="userSpaceOnUse" width="200" height="200">
-        <image href="assets/logo-pattern.jpg" width="200" height="200" />
+        <image href="assets/logo-pattern.webp" width="200" height="200" />
       </pattern>
     </defs>
   </svg>
@@ -57,7 +59,7 @@
             <span class="badge">Bestseller</span>
             <svg viewBox="0 0 200 200" aria-hidden="true">
               <path d="M70 30 L48 37 L18 62 L36 88 L52 78 L52 178 L148 178 L148 78 L164 88 L182 62 L152 37 L130 30 Q100 50 70 30Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
-              <image href="assets/logo.png" x="62" y="58" width="76" height="76" />
+              <image href="assets/logo-sm.webp" x="62" y="58" width="76" height="76" />
             </svg>
           </div>
           <div class="product-info">
@@ -77,7 +79,7 @@
               <path d="M68 34 Q100 4 132 34 L154 40 L184 112 L162 120 L150 92 L150 182 L50 182 L50 92 L38 120 L16 112 L46 40 Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
               <path d="M74 36 Q100 62 126 36" fill="none" stroke="#333" stroke-width="2"/>
               <path d="M70 140 L130 140 L136 170 L64 170 Z" fill="none" stroke="#2a2a32" stroke-width="1.5"/>
-              <image href="assets/logo.png" x="66" y="64" width="68" height="68" />
+              <image href="assets/logo-sm.webp" x="66" y="64" width="68" height="68" />
             </svg>
           </div>
           <div class="product-info">
@@ -97,7 +99,7 @@
               <path d="M42 124 Q40 52 100 50 Q160 52 160 124 Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
               <path d="M30 124 Q100 108 186 126 L180 138 Q100 120 28 136 Z" fill="#111" stroke="#333" stroke-width="1.5"/>
               <circle cx="100" cy="52" r="4" fill="#222"/>
-              <image href="assets/logo.png" x="64" y="66" width="72" height="72" />
+              <image href="assets/logo-sm.webp" x="64" y="66" width="72" height="72" />
             </svg>
           </div>
           <div class="product-info">
@@ -114,7 +116,7 @@
           <div class="product-art">
             <svg viewBox="0 0 200 200" aria-hidden="true">
               <path d="M72 28 Q80 62 100 64 Q120 62 128 28 L142 30 Q138 72 152 88 L152 180 L48 180 L48 88 Q62 72 58 30 Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
-              <image href="assets/logo.png" x="64" y="82" width="72" height="72" />
+              <image href="assets/logo-sm.webp" x="64" y="82" width="72" height="72" />
             </svg>
           </div>
           <div class="product-info">
@@ -134,7 +136,7 @@
             <svg viewBox="0 0 200 200" aria-hidden="true">
               <g transform="rotate(-8 100 100)">
                 <rect x="34" y="44" width="132" height="112" rx="18" fill="#fff"/>
-                <image href="assets/logo.png" x="40" y="40" width="120" height="120" />
+                <image href="assets/logo-sm.webp" x="40" y="40" width="120" height="120" />
               </g>
               <path transform="translate(150 150) rotate(12)" d="M0 -7 C0 -20 -22 -20 -22 -4 C-22 9 -4 13 0 22 C4 13 22 9 22 -4 C22 -20 0 -20 0 -7Z" fill="#fff" stroke="#000" stroke-width="2"/>
               <path transform="translate(40 150) rotate(-10)" d="M-2 -22 L13 -22 L4 -4 L13 -4 L-9 22 L-1 1 L-11 1 Z" fill="#fff" stroke="#000" stroke-width="2"/>
@@ -154,7 +156,7 @@
           <div class="product-art">
             <svg viewBox="0 0 200 200" aria-hidden="true">
               <rect x="44" y="20" width="112" height="160" fill="#000" stroke="#fff" stroke-width="3"/>
-              <image href="assets/logo-pattern.jpg" x="46" y="44" width="108" height="108" preserveAspectRatio="xMidYMid slice"/>
+              <image href="assets/logo-pattern.webp" x="46" y="44" width="108" height="108" preserveAspectRatio="xMidYMid slice"/>
             </svg>
           </div>
           <div class="product-info">
@@ -183,7 +185,7 @@
   </aside>
 
   <footer class="site-footer">
-    <img src="assets/logo.png" alt="">
+    <img src="assets/logo-sm.webp" alt="" width="220" height="220" loading="lazy" decoding="async">
     <nav aria-label="Footer">
       <a href="music.html">Music</a>
       <a href="store.html">Store</a>
@@ -194,7 +196,7 @@
     <span>&copy; <span data-year></span> Miss Behavior &middot; Reno, NV</span>
   </footer>
 
-  <script src="js/config.js"></script>
-  <script src="js/site.js"></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/site.js" defer></script>
 </body>
 </html>

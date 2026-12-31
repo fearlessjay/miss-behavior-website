@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact &amp; Bookings — Miss Behavior</title>
   <meta name="description" content="Book Miss Behavior, bass house DJ from Reno, NV, for clubs, festivals and private events.">
-  <link rel="icon" href="assets/logo.png">
+  <link rel="icon" href="assets/logo-sm.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +18,7 @@
   <canvas class="decor-bg" aria-hidden="true"></canvas>
 
   <header class="site-nav">
-    <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
+    <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo-sm.webp" alt="Miss Behavior" width="220" height="220" fetchpriority="high" decoding="async"></a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
     <nav aria-label="Primary">
       <ul class="nav-links">
@@ -90,7 +92,7 @@
   </main>
 
   <footer class="site-footer">
-    <img src="assets/logo.png" alt="">
+    <img src="assets/logo-sm.webp" alt="" width="220" height="220" loading="lazy" decoding="async">
     <nav aria-label="Footer">
       <a href="music.html">Music</a>
       <a href="store.html">Store</a>
@@ -101,6 +103,6 @@
     <span>&copy; <span data-year></span> Miss Behavior &middot; Reno, NV</span>
   </footer>
 
-  <script src="js/site.js"></script>
+  <script src="js/site.js" defer></script>
 </body>
 </html>

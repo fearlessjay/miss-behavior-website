@@ -58,7 +58,7 @@
   let target = 0, prog = 0, lastDrawn = -1;
 
   const logo = new Image();
-  logo.src = 'assets/logo.png';
+  logo.src = 'assets/logo.webp';
 
   /* equalizer bars behind the glass */
   const eq = document.querySelector('.behind-eq');
