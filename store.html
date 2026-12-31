@@ -12,16 +12,19 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-to-main" href="#main">Skip to main content</a>
   <canvas class="decor-bg" aria-hidden="true"></canvas>
 
   <header class="site-nav">
     <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="music.html">Music</a></li>
-      <li><a href="store.html" aria-current="page">Store</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="store.html" aria-current="page">Store</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
   <!-- shared SVG bits for product art -->
@@ -37,7 +40,7 @@
     </defs>
   </svg>
 
-  <main class="page">
+  <main id="main" class="page">
     <section class="page-hero wrap">
       <p class="eyebrow">Official merch</p>
       <h1 class="glitch" data-text="Store">Store</h1>
@@ -52,13 +55,13 @@
         <article class="product glass" data-id="glitch-tee" data-name="Glitch Logo Tee" data-price="30">
           <div class="product-art">
             <span class="badge">Bestseller</span>
-            <svg viewBox="0 0 200 200">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
               <path d="M70 30 L48 37 L18 62 L36 88 L52 78 L52 178 L148 178 L148 78 L164 88 L182 62 L152 37 L130 30 Q100 50 70 30Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
               <image href="assets/logo.png" x="62" y="58" width="76" height="76" />
             </svg>
           </div>
           <div class="product-info">
-            <h3>Glitch Logo Tee</h3>
+            <h2>Glitch Logo Tee</h2>
             <p>Heavyweight black cotton, full-colour chromatic logo on the chest.</p>
             <div class="row">
               <span class="price">$30</span>
@@ -70,7 +73,7 @@
 
         <article class="product glass" data-id="heartbreaker-hoodie" data-name="Heartbreaker Hoodie" data-price="55">
           <div class="product-art">
-            <svg viewBox="0 0 200 200">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
               <path d="M68 34 Q100 4 132 34 L154 40 L184 112 L162 120 L150 92 L150 182 L50 182 L50 92 L38 120 L16 112 L46 40 Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
               <path d="M74 36 Q100 62 126 36" fill="none" stroke="#333" stroke-width="2"/>
               <path d="M70 140 L130 140 L136 170 L64 170 Z" fill="none" stroke="#2a2a32" stroke-width="1.5"/>
@@ -78,7 +81,7 @@
             </svg>
           </div>
           <div class="product-info">
-            <h3>Heartbreaker Hoodie</h3>
+            <h2>Heartbreaker Hoodie</h2>
             <p>Oversized fleece hoodie with logo front and hearts &amp; bolts down the sleeves.</p>
             <div class="row">
               <span class="price">$55</span>
@@ -90,7 +93,7 @@
 
         <article class="product glass" data-id="bolt-snapback" data-name="Bolt Snapback" data-price="28">
           <div class="product-art">
-            <svg viewBox="0 0 200 200">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
               <path d="M42 124 Q40 52 100 50 Q160 52 160 124 Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
               <path d="M30 124 Q100 108 186 126 L180 138 Q100 120 28 136 Z" fill="#111" stroke="#333" stroke-width="1.5"/>
               <circle cx="100" cy="52" r="4" fill="#222"/>
@@ -98,7 +101,7 @@
             </svg>
           </div>
           <div class="product-info">
-            <h3>Bolt Snapback</h3>
+            <h2>Bolt Snapback</h2>
             <p>Structured black snapback with embroidered glitch logo.</p>
             <div class="row">
               <span class="price">$28</span>
@@ -109,13 +112,13 @@
 
         <article class="product glass" data-id="misbehave-tank" data-name="Misbehave Tank" data-price="25">
           <div class="product-art">
-            <svg viewBox="0 0 200 200">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
               <path d="M72 28 Q80 62 100 64 Q120 62 128 28 L142 30 Q138 72 152 88 L152 180 L48 180 L48 88 Q62 72 58 30 Z" fill="url(#fabric)" stroke="#333" stroke-width="1.5"/>
               <image href="assets/logo.png" x="64" y="82" width="72" height="72" />
             </svg>
           </div>
           <div class="product-info">
-            <h3>Misbehave Tank</h3>
+            <h2>Misbehave Tank</h2>
             <p>Cut-off muscle tank built for sweaty dancefloors and festival heat.</p>
             <div class="row">
               <span class="price">$25</span>
@@ -128,7 +131,7 @@
         <article class="product glass" data-id="sticker-pack" data-name="Sticker Pack" data-price="8">
           <div class="product-art">
             <span class="badge">New</span>
-            <svg viewBox="0 0 200 200">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
               <g transform="rotate(-8 100 100)">
                 <rect x="34" y="44" width="132" height="112" rx="18" fill="#fff"/>
                 <image href="assets/logo.png" x="40" y="40" width="120" height="120" />
@@ -138,7 +141,7 @@
             </svg>
           </div>
           <div class="product-info">
-            <h3>Sticker Pack</h3>
+            <h2>Sticker Pack</h2>
             <p>Five weatherproof vinyl stickers. Slap them on your decks, laptop, or bad ideas.</p>
             <div class="row">
               <span class="price">$8</span>
@@ -149,13 +152,13 @@
 
         <article class="product glass" data-id="pattern-poster" data-name="Pattern Poster" data-price="15">
           <div class="product-art">
-            <svg viewBox="0 0 200 200">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
               <rect x="44" y="20" width="112" height="160" fill="#000" stroke="#fff" stroke-width="3"/>
               <image href="assets/logo-pattern.jpg" x="46" y="44" width="108" height="108" preserveAspectRatio="xMidYMid slice"/>
             </svg>
           </div>
           <div class="product-info">
-            <h3>Pattern Poster</h3>
+            <h2>Pattern Poster</h2>
             <p>18&times;24&Prime; matte print of the hearts &amp; lightning logo artwork.</p>
             <div class="row">
               <span class="price">$15</span>
@@ -169,7 +172,7 @@
   </main>
 
   <div class="cart-scrim" data-cart-close hidden></div>
-  <aside class="cart-drawer" aria-label="Shopping bag" hidden>
+  <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag" hidden>
     <header>
       <h2 class="rgb">Your bag</h2>
       <button class="cart-close" data-cart-close aria-label="Close bag">&times;</button>
@@ -181,12 +184,12 @@
 
   <footer class="site-footer">
     <img src="assets/logo.png" alt="">
-    <nav>
+    <nav aria-label="Footer">
       <a href="music.html">Music</a>
       <a href="store.html">Store</a>
       <a href="contact.html">Contact</a>
-      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud</a>
+      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud<span class="sr-only"> (opens in a new tab)</span></a>
     </nav>
     <span>&copy; <span data-year></span> Miss Behavior &middot; Reno, NV</span>
   </footer>

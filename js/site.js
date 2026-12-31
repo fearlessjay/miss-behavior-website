@@ -125,12 +125,20 @@ window.MB = (() => {
   /* ---------- mobile nav ---------- */
   const toggle = document.querySelector('.nav-toggle');
   if (toggle) {
+    const closeNav = (returnFocus = false) => {
+      document.body.classList.remove('nav-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      if (returnFocus) toggle.focus();
+    };
     toggle.addEventListener('click', () => {
       const open = document.body.classList.toggle('nav-open');
-      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-expanded', String(open));
     });
     document.querySelectorAll('.nav-links a').forEach(a =>
-      a.addEventListener('click', () => document.body.classList.remove('nav-open')));
+      a.addEventListener('click', () => closeNav(false)));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && document.body.classList.contains('nav-open')) closeNav(true);
+    });
   }
 
   /* ---------- year ---------- */
@@ -207,10 +215,16 @@ window.MB = (() => {
     }
     const rm = e.target.closest('.cart-items .rm');
     if (rm) { const cart = getCart(); cart.splice(+rm.dataset.i, 1); setCart(cart); }
-    if (e.target.closest('[data-cart-open]')) { e.preventDefault(); document.body.classList.add('cart-open'); }
+    if (e.target.closest('[data-cart-open]')) { e.preventDefault(); document.body.classList.add('cart-open'); document.querySelector('.cart-close')?.focus(); }
     if (e.target.closest('[data-cart-close]')) document.body.classList.remove('cart-open');
     const co = e.target.closest('[data-checkout]');
     if (co) checkout(co);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && document.body.classList.contains('cart-open')) {
+      document.body.classList.remove('cart-open');
+      document.querySelector('[data-cart-open]')?.focus();
+    }
   });
   renderCart();
 

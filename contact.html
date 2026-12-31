@@ -12,19 +12,22 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-to-main" href="#main">Skip to main content</a>
   <canvas class="decor-bg" aria-hidden="true"></canvas>
 
   <header class="site-nav">
     <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="music.html">Music</a></li>
-      <li><a href="store.html">Store</a></li>
-      <li><a href="contact.html" aria-current="page">Contact</a></li>
-    </ul>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main class="page">
+  <main id="main" class="page">
     <section class="page-hero wrap">
       <p class="eyebrow">Bookings &middot; Collabs &middot; Hellos</p>
       <h1 class="glitch" data-text="Contact">Contact</h1>
@@ -66,19 +69,19 @@
             <label for="f-msg">Message</label>
             <textarea id="f-msg" name="message" required placeholder="Tell me about the night — set length, vibe, capacity…"></textarea>
           </div>
-          <div class="full"><button class="btn" type="submit">Send it &#9889;</button></div>
+          <div class="full"><button class="btn" type="submit">Send it <span aria-hidden="true">&#9889;</span></button></div>
         </form>
 
         <aside class="contact-side">
           <div class="glass">
-            <h3 class="rgb">Based in Reno</h3>
+            <h2 class="rgb">Based in Reno</h2>
             <p>Available for clubs, festivals, warehouse parties, weddings with taste and private events across Reno, Lake Tahoe, Northern Nevada and beyond.</p>
           </div>
           <div class="glass">
-            <h3 class="rgb">Find me</h3>
+            <h2 class="rgb">Find me</h2>
             <ul class="socials">
-              <li><a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram <span>&rarr;</span></a></li>
-              <li><a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud <span>&rarr;</span></a></li>
+              <li><a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">&rarr;</span></a></li>
+              <li><a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud<span class="sr-only"> (opens in a new tab)</span> <span aria-hidden="true">&rarr;</span></a></li>
             </ul>
           </div>
         </aside>
@@ -88,12 +91,12 @@
 
   <footer class="site-footer">
     <img src="assets/logo.png" alt="">
-    <nav>
+    <nav aria-label="Footer">
       <a href="music.html">Music</a>
       <a href="store.html">Store</a>
       <a href="contact.html">Contact</a>
-      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud</a>
+      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud<span class="sr-only"> (opens in a new tab)</span></a>
     </nav>
     <span>&copy; <span data-year></span> Miss Behavior &middot; Reno, NV</span>
   </footer>

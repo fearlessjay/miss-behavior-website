@@ -36,6 +36,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap;
 }
+.skip-to-main {
+  position: fixed; top: -100px; left: 16px; z-index: 200;
+  padding: 12px 18px;
+  background: var(--yellow); color: var(--bg);
+  font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700;
+  text-decoration: none;
+  box-shadow: -3px 0 0 var(--cyan), 3px 0 0 var(--red);
+  transition: top 0.15s;
+}
+.skip-to-main:focus { top: 16px; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 
 /* film grain over everything */
 body::after {
@@ -69,6 +80,7 @@ body::after {
 .glitch { position: relative; display: inline-block; }
 .glitch::before, .glitch::after {
   content: attr(data-text);
+  content: attr(data-text) / "";
   position: absolute; inset: 0;
   pointer-events: none;
 }
@@ -105,9 +117,9 @@ body::after {
   box-shadow: -4px 0 0 var(--cyan) inset, 4px 0 0 var(--red) inset;
   transition: transform 0.2s, background 0.2s, filter 0.2s;
 }
-.btn:hover, .btn:focus-visible { transform: translate(-2px, -2px); background: var(--yellow); }
+.btn:hover, .btn:focus-visible { transform: translate(-2px, -2px); background: var(--yellow); color: var(--bg); }
 .btn.ghost { background: transparent; color: var(--ink); outline: 1px solid var(--line); outline-offset: -1px; }
-.btn.ghost:hover { background: rgba(255, 255, 255, 0.08); }
+.btn.ghost:hover, .btn.ghost:focus-visible { background: rgba(255, 255, 255, 0.12); color: var(--ink); outline: 2px solid var(--cyan); outline-offset: 2px; }
 
 /* ---------- glass cards (jagged "broken" corners) ---------- */
 .glass {
@@ -152,7 +164,7 @@ body::after {
   position: absolute; top: -8px; right: -16px;
   min-width: 18px; height: 18px; padding: 0 4px;
   border-radius: 9px;
-  background: var(--red); color: #fff;
+  background: #c41422; color: #fff;
   font: 700 0.65rem/18px var(--font-mono);
   text-align: center;
 }
@@ -177,10 +189,11 @@ body::after {
     background: rgba(5, 5, 7, 0.96);
     border-bottom: 1px solid var(--line);
     transform: translateY(-120%);
-    transition: transform 0.35s cubic-bezier(.2, .8, .2, 1);
+    visibility: hidden;
+    transition: transform 0.35s cubic-bezier(.2, .8, .2, 1), visibility 0.35s;
   }
   .nav-links a { font-size: 1.8rem; }
-  .nav-open .nav-links { transform: none; }
+  .nav-open .nav-links { transform: none; visibility: visible; }
 }
 
 /* ---------- floating decor canvas (sub pages) ---------- */
@@ -351,6 +364,7 @@ body::after {
 .shard-link.clickable:focus-visible .shard-label { color: var(--yellow); animation: jitter 0.25s steps(2) infinite; }
 .shard-link.clickable:hover .shard-edge polygon,
 .shard-link.clickable:focus-visible .shard-edge polygon { stroke: var(--cyan); }
+.shard-link.clickable:focus-visible .shard-edge polygon { stroke: var(--yellow); }
 @keyframes jitter {
   0% { transform: translate(-50%, -50%) rotate(var(--crot)) translate(1px, -1px); }
   50% { transform: translate(-50%, -50%) rotate(var(--crot)) translate(-2px, 1px); }
@@ -465,7 +479,7 @@ body::after {
   font: 700 0.65rem var(--font-mono); letter-spacing: 0.15em; text-transform: uppercase;
 }
 .product-info { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-.product-info h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.4rem; line-height: 1.05; }
+.product-info h2, .product-info h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.4rem; line-height: 1.05; }
 .product-info p { color: var(--muted); font-size: 0.9rem; }
 .product-info .row { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; }
 .price { font-family: var(--font-mono); font-weight: 700; font-size: 1.1rem; color: var(--yellow); }
@@ -520,6 +534,7 @@ body::after {
 }
 .field select option { background: var(--bg); }
 .field textarea { min-height: 140px; resize: vertical; }
+.field input::placeholder, .field textarea::placeholder { color: var(--muted); opacity: 1; }
 .field input:focus, .field select:focus, .field textarea:focus {
   outline: none;
   border-color: var(--cyan);
@@ -527,7 +542,7 @@ body::after {
 }
 .contact-side { display: grid; gap: 22px; }
 .contact-side .glass { padding: 26px; }
-.contact-side h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; margin-bottom: 8px; }
+.contact-side h2, .contact-side h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; margin-bottom: 8px; }
 .contact-side p { color: #cfcfdc; }
 .socials { list-style: none; display: grid; gap: 10px; margin-top: 10px; }
 .socials a {

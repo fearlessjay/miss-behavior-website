@@ -12,19 +12,22 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-clear-cart>
+  <a class="skip-to-main" href="#main">Skip to main content</a>
   <canvas class="decor-bg" aria-hidden="true"></canvas>
 
   <header class="site-nav">
     <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="music.html">Music</a></li>
-      <li><a href="store.html">Store</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main class="page">
+  <main id="main" class="page">
     <section class="page-hero wrap">
       <p class="eyebrow">Order confirmed</p>
       <h1 class="glitch" data-text="Thank you">Thank you</h1>
@@ -35,7 +38,7 @@
 
   <footer class="site-footer">
     <img src="assets/logo.png" alt="">
-    <nav>
+    <nav aria-label="Footer">
       <a href="music.html">Music</a>
       <a href="store.html">Store</a>
       <a href="contact.html">Contact</a>

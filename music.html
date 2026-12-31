@@ -12,19 +12,22 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-to-main" href="#main">Skip to main content</a>
   <canvas class="decor-bg" aria-hidden="true"></canvas>
 
   <header class="site-nav">
     <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="music.html" aria-current="page">Music</a></li>
-      <li><a href="store.html">Store</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="music.html" aria-current="page">Music</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main class="page">
+  <main id="main" class="page">
     <section class="page-hero wrap">
       <svg class="crack-lines" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
         <g fill="none" stroke="#fff" stroke-width="1">
@@ -46,17 +49,17 @@
           <h3>MissiN Practice Vol 1 - 2026 Cuts</h3>
           <p>Wobbling basslines, rude vocal chops and big-room bass house energy &mdash; recorded live in Reno.</p>
           <div class="embed-slot">
-            <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2467677498&color=%23000000&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
-            <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;margin-top:6px;"><a href="https://soundcloud.com/missbehavioring" title="Miss Behavior" target="_blank" rel="noopener" style="color: #cccccc; text-decoration: none;">Miss Behavior</a> &middot; <a href="https://soundcloud.com/missbehavioring/missin-practice-cut-1" title="MissiN Practice Cut 1" target="_blank" rel="noopener" style="color: #cccccc; text-decoration: none;">MissiN Practice Cut 1</a></div>
+            <iframe title="SoundCloud player: MissiN Practice Vol 1 - 2026 Cuts" width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2467677498&color=%23000000&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
+            <div style="font-size: 12px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;margin-top:6px;"><a href="https://soundcloud.com/missbehavioring" title="Miss Behavior" target="_blank" rel="noopener" style="color: #cccccc; text-decoration: none;">Miss Behavior<span class="sr-only"> (opens in a new tab)</span></a> &middot; <a href="https://soundcloud.com/missbehavioring/missin-practice-cut-1" title="MissiN Practice Cut 1" target="_blank" rel="noopener" style="color: #cccccc; text-decoration: none;">MissiN Practice Cut 1<span class="sr-only"> (opens in a new tab)</span></a></div>
           </div>
-          <div><a class="btn" href="https://soundcloud.com/missbehavioring/missin-practice-cut-1" target="_blank" rel="noopener">Listen on SoundCloud</a></div>
+          <div><a class="btn" href="https://soundcloud.com/missbehavioring/missin-practice-cut-1" target="_blank" rel="noopener">Listen on SoundCloud<span class="sr-only"> (opens in a new tab)</span></a></div>
         </div>
       </article>
     </section>
 
     <section class="section wrap">
       <h2 class="section-title">Mixes</h2>
-      <p style="color: var(--muted); margin-bottom: 18px;">More mixes dropping soon &mdash; follow on <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener" style="color: var(--yellow);">SoundCloud</a>.</p>
+      <p style="color: var(--muted); margin-bottom: 18px;">More mixes dropping soon &mdash; follow on <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener" style="color: var(--yellow);">SoundCloud<span class="sr-only"> (opens in a new tab)</span></a>.</p>
       <div class="mix-grid" id="mix-grid">
         <!--
         <article class="mix-card glass">
@@ -129,12 +132,12 @@
 
   <footer class="site-footer">
     <img src="assets/logo.png" alt="">
-    <nav>
+    <nav aria-label="Footer">
       <a href="music.html">Music</a>
       <a href="store.html">Store</a>
       <a href="contact.html">Contact</a>
-      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud</a>
+      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud<span class="sr-only"> (opens in a new tab)</span></a>
     </nav>
     <span>&copy; <span data-year></span> Miss Behavior &middot; Reno, NV</span>
   </footer>

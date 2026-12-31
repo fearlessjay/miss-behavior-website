@@ -13,28 +13,31 @@
   <noscript><style>.shard-link{visibility:visible;position:relative}.stage{height:auto}.stage-sticky{position:relative}</style></noscript>
 </head>
 <body class="home">
+  <a class="skip-to-main" href="#main">Skip to main content</a>
 
   <header class="site-nav">
     <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="music.html">Music</a></li>
-      <li><a href="store.html">Store</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="store.html">Store</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="stage" aria-label="Introduction">
       <div class="stage-sticky">
 
         <!-- revealed behind the glass once it breaks -->
-        <div class="behind" aria-hidden="true">
+        <div class="behind">
           <div class="finale">
             <p class="eyebrow">Reno, NV &middot; Bass House</p>
             <h2 class="rgb">Pick your poison</h2>
           </div>
-          <div class="behind-eq"></div>
+          <div class="behind-eq" aria-hidden="true"></div>
         </div>
 
         <!-- the pane of glass (logo + doodles) and its falling shards -->
@@ -92,12 +95,12 @@
 
   <footer class="site-footer">
     <img src="assets/logo.png" alt="">
-    <nav>
+    <nav aria-label="Footer">
       <a href="music.html">Music</a>
       <a href="store.html">Store</a>
       <a href="contact.html">Contact</a>
-      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
-      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener" aria-label="SoundCloud">SoundCloud</a>
+      <a href="https://www.instagram.com/miss.bhavior" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://soundcloud.com/missbehavioring" target="_blank" rel="noopener">SoundCloud<span class="sr-only"> (opens in a new tab)</span></a>
     </nav>
     <span>&copy; <span data-year></span> Miss Behavior &middot; Reno, NV</span>
   </footer>

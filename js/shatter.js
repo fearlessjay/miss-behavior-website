@@ -521,7 +521,10 @@
 
   document.querySelector('[data-skip]')?.addEventListener('click', () => {
     const total = stage.offsetHeight - sticky.clientHeight;
-    scrollTo({ top: stage.offsetTop + total * 0.86, behavior: 'smooth' });
+    scrollTo({ top: stage.offsetTop + total * 0.86, behavior: reduce ? 'auto' : 'smooth' });
+    setTimeout(() => {
+      if (links[0]) { links[0].tabIndex = 0; links[0].focus({ preventScroll: true }); }
+    }, reduce ? 50 : 650);
   });
 
   const start = () => {
