@@ -1,0 +1,33 @@
+# Cloudflare Worker that creates Stripe Checkout sessions for the store.
+# Deploy:  cd stripe-worker  →  npx wrangler login  →  npx wrangler secret put STRIPE_SECRET_KEY  →  npx wrangler deploy
+name = "miss-behavior-checkout"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Your live site (no trailing slash). Stripe sends shoppers back here.
+SITE_URL = "https://www.YOURDOMAIN.com"
+
+# Sites allowed to call this worker (comma separated).
+ALLOWED_ORIGINS = "https://www.YOURDOMAIN.com,https://YOURDOMAIN.com,https://fearlessjay.github.io,http://localhost:5500"
+
+# Countries you ship to (2-letter codes, comma separated).
+SHIP_COUNTRIES = "US"
+
+# Optional: a Stripe shipping rate ID (shr_...) from Dashboard → Product catalog → Shipping rates.
+SHIPPING_RATE = ""
+
+# Product id on the website → Stripe Price ID (price_...) from Dashboard → Product catalog.
+PRICE_MAP = '''
+{
+  "glitch-tee": "price_REPLACE_ME",
+  "heartbreaker-hoodie": "price_REPLACE_ME",
+  "bolt-snapback": "price_REPLACE_ME",
+  "misbehave-tank": "price_REPLACE_ME",
+  "sticker-pack": "price_REPLACE_ME",
+  "pattern-poster": "price_REPLACE_ME"
+}
+'''
+
+# The secret key is NOT stored here. Set it with:
+#   npx wrangler secret put STRIPE_SECRET_KEY

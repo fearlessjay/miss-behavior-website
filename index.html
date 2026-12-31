@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miss Behavior — Bass House DJ · Reno, NV</title>
+  <meta name="description" content="Miss Behavior is a Reno, Nevada DJ serving bass house and genre-hopping mixes — tech house, UK garage, breaks and electro.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.shard-link{visibility:visible;position:relative}.stage{height:auto}.stage-sticky{position:relative}</style></noscript>
+</head>
+<body class="home">
+
+  <header class="site-nav">
+    <a class="nav-logo" href="index.html" aria-label="Miss Behavior home"><img src="assets/logo.png" alt="Miss Behavior"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="music.html">Music</a></li>
+      <li><a href="store.html">Store</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="stage" aria-label="Introduction">
+      <div class="stage-sticky">
+
+        <!-- revealed behind the glass once it breaks -->
+        <div class="behind" aria-hidden="true">
+          <div class="finale">
+            <p class="eyebrow">Reno, NV &middot; Bass House</p>
+            <h2 class="rgb">Pick your poison</h2>
+          </div>
+          <div class="behind-eq"></div>
+        </div>
+
+        <!-- the pane of glass (logo + doodles) and its falling shards -->
+        <canvas id="shatter-canvas" aria-hidden="true"></canvas>
+
+        <div class="intro">
+          <h1 class="sr-only">Miss Behavior</h1>
+          <p class="eyebrow">Reno, NV &middot; Bass House DJ</p>
+          <p class="intro-text">
+            <strong>Miss Behavior</strong> brings the wobble &mdash; rolling bass house basslines, chopped-up vocals
+            and filthy drops, cut with a genre-hopping streak of tech house, UK garage, breaks and electro.
+            Holding it down in the Biggest Little City&rsquo;s late-night scene, every set is built to make you misbehave.
+          </p>
+          <div><button class="skip-link" type="button" data-skip>Skip to menu</button></div>
+        </div>
+
+        <!-- three major shards that become the site links -->
+        <nav class="majors" aria-label="Main sections" id="menu">
+          <a class="shard-link" href="music.html">
+            <span class="shard-float">
+              <span class="shard-clip"><span class="shard-tint"></span></span>
+              <svg class="shard-edge" aria-hidden="true"><polygon /></svg>
+              <span class="shard-label">Music<small>Listen</small></span>
+            </span>
+          </a>
+          <a class="shard-link" href="store.html">
+            <span class="shard-float">
+              <span class="shard-clip"><span class="shard-tint"></span></span>
+              <svg class="shard-edge" aria-hidden="true"><polygon /></svg>
+              <span class="shard-label">Store<small>Coming soon</small></span>
+            </span>
+          </a>
+          <a class="shard-link" href="contact.html">
+            <span class="shard-float">
+              <span class="shard-clip"><span class="shard-tint"></span></span>
+              <svg class="shard-edge" aria-hidden="true"><polygon /></svg>
+              <span class="shard-label">Contact<small>Bookings</small></span>
+            </span>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="after">
+      <p class="eyebrow">Live in the Biggest Little City</p>
+      <h2 class="rgb">Book the bad influence.</h2>
+      <p>Clubs, festivals, warehouse parties, private events &mdash; Reno, Tahoe and anywhere the bass is welcome.
+        Expect heavy low-end, cheeky edits and zero chill.</p>
+      <div class="actions">
+        <a class="btn" href="contact.html">Book Miss Behavior</a>
+        <a class="btn ghost" href="music.html">Hear the latest mix</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="assets/logo.png" alt="">
+    <nav>
+      <a href="music.html">Music</a>
+      <a href="store.html">Store</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="SoundCloud">SoundCloud</a>
+    </nav>
+    <span>&copy; <span data-year></span> Miss Behavior &middot; Reno, NV</span>
+  </footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/shatter.js"></script>
+</body>
+</html>

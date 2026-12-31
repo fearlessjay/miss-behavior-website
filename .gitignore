@@ -1,0 +1,10 @@
+# Never commit secrets
+.dev.vars
+.env
+*.local
+stripe-worker/node_modules/
+stripe-worker/.wrangler/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
