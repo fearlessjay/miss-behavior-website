@@ -17,7 +17,7 @@ stripe-worker/    Cloudflare Worker that creates Stripe Checkout sessions
 
 ## 1. Custom domain (Namecheap → GitHub Pages)
 
-1. In the repo on GitHub: **Settings → Pages → Custom domain** → enter `www.YOURDOMAIN.com` → Save.
+1. In the repo on GitHub: **Settings → Pages → Custom domain** → enter `www.missbhavior.com` → Save.
    (This creates a `CNAME` file in the repo.)
 2. In Namecheap: **Domain List → Manage → Advanced DNS**. Delete the default parking records
    (`CNAME www → parkingpage.namecheap.com` and the URL Redirect record), then add:
@@ -31,7 +31,7 @@ stripe-worker/    Cloudflare Worker that creates Stripe Checkout sessions
    | CNAME | www  | fearlessjay.github.io.   |
 
 3. Wait for DNS (usually 10–60 min, up to 24 h). Back in **Settings → Pages**, once the DNS check
-   passes, tick **Enforce HTTPS**. `YOURDOMAIN.com` will redirect to `www.YOURDOMAIN.com`.
+   passes, tick **Enforce HTTPS**. `missbhavior.com` will redirect to `www.missbhavior.com`.
 
 > Optional but recommended: verify the domain under your GitHub profile
 > **Settings → Pages → Add a domain** to stop anyone else claiming it.
